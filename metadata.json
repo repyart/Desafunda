@@ -1,0 +1,6 @@
+{
+  "name": "DESAFUNDA",
+  "description": "Aplicativo completo de controle e planejamento financeiro pessoal. Menos aperto. Mais controle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
