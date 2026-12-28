@@ -4,7 +4,7 @@ import { X } from 'lucide-react';
 export const BrandLogo: React.FC<{ compact?: boolean }> = ({ compact = false }) => (
   <div className="flex items-center gap-3 select-none">
     <img
-      src="/pwa-192x192.png"
+      src={`${import.meta.env.BASE_URL}pwa-192x192.png`}
       alt="DESAFUNDA"
       className="w-9 h-9 rounded-lg object-cover shrink-0 border border-[#E3E7EC]/60"
     />

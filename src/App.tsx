@@ -202,7 +202,7 @@ export default function App() {
     if (critical.length > 0) {
       new Notification('DESAFUNDA — Lembretes financeiros', {
         body: `${critical.length} alerta(s) importante(s): ${critical[0].title}`,
-        icon: '/pwa-192x192.png',
+        icon: `${import.meta.env.BASE_URL}pwa-192x192.png`,
       });
       window.sessionStorage.setItem('desafunda_notified', '1');
     }
